@@ -1,0 +1,1 @@
+![not found](https://github.com/devond76180/Telescope-Controller-pi/blob/master/pictures/skysafari1.png)
