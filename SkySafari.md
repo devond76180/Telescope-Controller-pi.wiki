@@ -1,1 +1,1 @@
-![not found](https://github.com/devond76180/Telescope-Controller-pi/blob/master/pictures/skysafari1.png)
+![not found](https://raw.githubusercontent.com/devond76180/Telescope-Controller-pi/master/pictures/skysafari5_ScopeSetup.png)
